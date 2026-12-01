@@ -97,7 +97,11 @@
     "@humanfs/node": "^0.16.8",
     "fast-uri": "^3.1.9",
     "js-yaml": "^4.3.2",
-    "qs": "^6.16.0"
+    "qs": "^6.16.1",
+    "minimatch": "^11.0.5",
+    "@bundled-es-modules/glob": {
+      "glob": "^14.0.6"
+    }
   },
   "devDependencies": {
     "@commitlint/cli": "^20.5.0",
