@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a problem with Tailwind Dictionary.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Tailwind Dictionary version
+      placeholder: Installed package version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the command, a minimal config, and the affected input tokens. Show the generated theme or CSS if it helps.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: Describe what you expected and what happened. Add an error message or screenshot if it helps.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include your OS, Node.js version, and Tailwind CSS version.
